@@ -1,0 +1,134 @@
+company,location,industry,total_laid_off,percentage_laid_off,date,stage,country,funds_raised_millions
+Amazon,Seattle WA,Retail,18000,0.06,2025-01-04,Post-IPO,United States,
+Google,San Francisco,Tech,12000,,January 2025,Post-IPO,USA,
+Meta Platforms,Menlo Park CA,Technology,11000,0.13,2025-01-18,Post-IPO,United States,
+microsoft,Redmond,tech,10000,0.05,2025/02/10,Post-IPO,United States,
+Cisco Systems,San Jose,Networking/Telecom,4000,0.05,12-02-2025,Post-IPO,US,
+Salesforce,San Francisco,CRM/Cloud,7900,0.1,2025-01-26,Post-IPO,United States,
+SAP,Walldorf,Enterprise Software,8000,0.08,2025-01-29,Post-IPO,Germany,
+IBM,Armonk NY,IT Services,3900,NULL,2025-03-02,Post-IPO,United States,
+Intel Corporation,Santa Clara,Semiconductors,15000,0.15,2025/02/15,Post-IPO,USA,
+Dell Technologies,Round Rock TX,Hardware,13000,0.05,2025-02-14,Post-IPO,United States,
+HP Inc,Palo Alto,Hardware / Electronics,6000,0.12,2025-02-01,Post-IPO,United States,
+hp inc,Palo Alto,hardware/electronics,6000,0.12,2025-02-01,Post-IPO,United States,
+Byju's,Bengaluru,Edtech,4000,0.25,2025-01-10,Series F,India,1200
+byjus,Bangalore,EdTech,4000,,January 10 2025,Series F,India,1200
+Paytm,Noida,Fintech,1000,0.1,2025-01-22,Post-IPO,India,
+Ola Electric,Bengaluru,EV/Automotive,1500,0.2,2025-02-05,Post-IPO,INDIA,660
+PhonePe,Bangalore,Fintech,500,0.07,2025-03-10,Series D,India,850
+Swiggy,Bengaluru ,Food Delivery,1100,0.15,2025-01-30,Post-IPO,India,
+Meesho,Bangalore,E-commerce,800,0.12,2025-02-20,Series F,india,570
+Unacademy,Bangalore,EdTech,350,0.2,2025-03-05,Series F,India,440
+CRED,Bengaluru,Fintech,200,0.15,2025-01-25,Series F,India,800
+Zetwerk,Bangalore,Manufacturing,150,,2025-02-28,Series F,India,610
+Ola cabs,Bengaluru,Ride Hailing,1200,0.12,2025-03-15,Post-IPO,India,
+Nykaa,Mumbai,E-commerce / Beauty,300,0.08,2025-02-10,Post-IPO,india,
+Zomato,Gurugram,food delivery,600,0.06,2025-01-28,Post-IPO,India,
+Flipkart,Bengaluru,E Commerce,1800,0.09,2025-03-01,Private,India,
+Grab Holdings,Singapore,Super App,1000,0.11,2025-02-18,Post-IPO,Singapore,
+Sea Limited,Singapore,E-commerce,5000,0.1,2025-01-15,Post-IPO,Singapore,
+Shopee,Singapore,ecommerce,NULL,0.08,2025-01-15,Post-IPO,Singapore,
+GoTo Group,Jakarta,Super App,1300,0.12,2025-02-22,Post-IPO,Indonesia,
+Tokopedia,Jakarta,E-Commerce,700,0.1,2025-03-08,Post-IPO,Indonesia,
+Traveloka,Jakarta,Travel Tech,400,0.09,2025-02-12,Series F,Indonesia,750
+Bukalapak,Jakarta,E-Commerce,500,,2025-01-20,Post-IPO,Indonesia,
+Lazada,Singapore,E-commerce,2000,0.3,2025-03-20,Subsidiary,Singapore,
+Razer Inc,Singapore,Gaming hardware,600,0.13,2025-02-05,Post-IPO,Singapore,
+Klarna,Stockholm,Fintech,700,0.1,2025-01-22,Series E,Sweden,4000
+Spotify Technology,Stockholm,Audio Streaming,1500,0.17,2025-01-23,Post-IPO,Sweden,
+Bolt,Tallinn,Ride Hailing,400,0.12,2025-02-25,Series F,Estonia,1700
+Revolut,London,Neobank,300,0.05,2025-03-10,Series E,UK,1700
+Deliveroo,London,food delivery,350,0.09,2025-01-18,Post-IPO,United Kingdom,
+Monzo,London,Neobank,100,0.04,2025-02-14,Series G,United Kingdom,900
+Wise,London,Fintech,200,0.05,2025-03-05,Post-IPO,United Kingdom,
+N26,Berlin,neobank,250,0.08,2025-02-20,Series E,Germany,800
+Zalando,Berlin,Fashion E-Commerce,800,0.06,2025-01-28,Post-IPO,Germany,
+HelloFresh,Berlin,Food/Meal Kits,1000,0.08,2025-02-10,Post-IPO,Germany,
+AUTO1 Group,Berlin,Automotive,600,0.1,2025-03-01,Post-IPO,germany,
+Gorillas,Berlin,Quick commerce,300,,2025-01-15,Series C,Germany,300
+BioNTech,Mainz,Biotech / Pharma,500,0.07,2025-02-28,Post-IPO,Germany,
+Cabify,Madrid,Ride Hailing,250,0.12,2025-03-12,Series F,Spain,750
+Glovo,Barcelona,food delivery,400,0.15,2025-01-30,Series F,Spain,1200
+Vinted,Vilnius,Fashion Resale,200,0.09,2025-02-18,Series F,Lithuania,600
+OLX Group,Amsterdam,Classifieds,1500,0.14,2025-01-22,Subsidiary,Netherlands,
+Adyen,Amsterdam,Payments/Fintech,300,0.06,2025-03-08,Post-IPO,Netherlands,
+Booking.com,Amsterdam,Travel,1500,0.14,2025-02-05,Post-IPO,netherlands,
+Jumia Technologies,Lagos,E-commerce,400,0.18,2025-01-25,Post-IPO,Nigeria,
+Flutterwave,Lagos,Fintech,200,0.12,2025-02-15,Series D,Nigeria,500
+Paystack,Lagos,Fintech,100,,2025-03-05,Acquired,nigeria,
+Wave,Dakar,Fintech,150,0.1,2025-02-28,Series A,Senegal,200
+Chipper Cash,San Francisco,Fintech,100,0.15,2025-01-20,Series C,USA,350
+Carro,Singapore,Automotive/AI,200,0.14,2025-03-15,Series C,singapore,360
+Carousell,Singapore,Classifieds,150,0.1,2025-02-10,Series D,Singapore,200
+PropertyGuru,Singapore,PropTech,200,0.12,2025-01-28,Post-IPO,Singapore,
+99.co,Singapore,PropTech,80,,2025-03-01,Series C,Singapore,100
+Ninja Van,Singapore,Logistics,500,0.08,2025-02-22,Series E,Singapore,950
+Stripe,San Francisco,Fintech,1100,0.14,2025-01-16,Private,United States,8000
+Brex,San Francisco,Fintech,150,0.07,2025-02-28,Series D,United States,1500
+Rippling,san francisco,HR Tech,200,0.08,2025-03-10,Series E,United States,1200
+Faire,San Francisco,B2B Marketplace,250,0.19,2025-01-22,Series G,United states,1260
+Chime,San Francisco,neobank,200,0.1,2025-02-14,Series G,USA,2300
+Robinhood,Menlo park,Fintech,300,0.09,2025-03-05,Post-IPO,United States,
+Toast Inc,Boston,Restaurant Tech,550,0.1,2025-01-30,Post-IPO,United States,
+Sweetgreen,Los Angeles,Food/Restaurant,200,0.08,2025-02-20,Post-IPO,united states,
+Bird Rides,Miami,Micro Mobility,350,,2025-01-15,Post-IPO,United States,
+Peloton Interactive,New York,Fitness/Hardware,800,0.12,2025-02-10,Post-IPO,United States,
+Opendoor,San Francisco,Proptech,400,0.18,2025-01-25,Post-IPO,United States,
+Compass Inc,New York,Real Estate Tech,700,0.1,2025-03-08,Post-IPO,United States,
+WeWork,New York,Co-working,300,0.2,2025-02-18,Post-Bankruptcy,United States,
+Carvana,Tempe AZ,Automotive,1400,0.07,2025-01-28,Post-IPO,United States,
+Rivian,Normal IL,EV/Automotive,1000,0.06,2025-03-12,Post-IPO,united states,
+Lucid Motors,Newark CA,EV/Automotive,400,0.06,2025-02-25,Post-IPO,United States,
+Canoo,Dallas,EV/Automotive,NULL,NULL,2025-01-10,Post-IPO,United states,
+Lilium,Munich,Aviation/EV,500,0.8,2025-01-20,Post-IPO,Germany,
+Northvolt,Stockholm,EV Battery,1600,0.2,2025-02-05,Private,Sweden,
+Arrival,London,EV / Automotive,800,0.5,2025-01-18,Post-IPO,United Kingdom,
+Oatly,Malmo,FMCG / Food,400,0.15,2025-02-28,Post-IPO,Sweden,
+Gorillas ,Berlin,Quick Commerce,300,,2025-01-15,Series C,Germany,300
+Getir,Istanbul,Quick Commerce,2500,0.25,2025-01-22,Series E,Turkey,1800
+Trendyol,Istanbul,E-Commerce,1000,0.1,2025-02-15,Series C,Turkey,1500
+Hepsiburada,Istanbul,E-commerce,600,0.12,2025-03-10,Post-IPO,turkey,
+Alibaba,Hangzhou,E-commerce / Cloud,18000,0.07,2025-01-30,Post-IPO,China,
+JD.com,Beijing,e-commerce,10000,0.05,2025-02-20,Post-IPO,China,
+Baidu,Beijing,Search/AI,3000,0.06,2025-03-05,Post-IPO,China,
+Meituan,Beijing,Super App / Delivery,5000,0.07,2025-01-25,Post-IPO,China,
+DiDi Global,Beijing,Ride Hailing,2000,0.12,2025-02-10,Post-IPO,China,
+ByteDance,Beijing,Social Media/AI,7000,0.05,2025-03-15,Private,China,
+SHEIN,Singapore,Fashion E-Commerce,500,0.06,2025-02-22,Private,China,
+Pinduoduo,Shanghai,E-commerce,2000,0.06,2025-01-18,Post-IPO,China,
+Nubank,Sao Paulo,Neobank,500,0.05,2025-02-05,Post-IPO,Brazil,
+iFood,Sao Paulo,food delivery,600,0.09,2025-03-01,Series F,Brazil,700
+VTEX,Sao Paulo,E-Commerce,400,0.15,2025-01-28,Post-IPO,Brazil,
+Rappi,Bogotá,Super App / Delivery,1000,0.14,2025-02-18,Series F,Colombia,1400
+Mercado Libre,Buenos Aires,E-commerce,3000,0.07,2025-01-15,Post-IPO,Argentina,
+Cabify,Madrid,Ride-Hailing,250,0.12,2025-03-12,Series F,Spain,750
+Paidy,Tokyo,BNPL/Fintech,200,0.12,2025-02-28,Acquired,Japan,
+LINE,Tokyo,Messaging/Tech,1000,0.08,2025-03-08,Post-IPO,japan,
+Kakao,Seongnam,Super App,1500,0.1,2025-01-22,Post-IPO,South Korea,
+Krafton,Seoul,Gaming,400,0.08,2025-02-12,Post-IPO,South Korea,
+Dunamu,Seoul,Crypto/Fintech,200,0.15,2025-03-01,Private,South Korea,150
+Coupang,Seoul,E-commerce,2000,0.07,2025-01-30,Post-IPO,South korea,
+Careem,Dubai,Ride Hailing / SuperApp,500,0.2,2025-02-20,Acquired,UAE,
+Property Finder,Dubai,PropTech,150,0.1,2025-03-10,Series D,UAE,200
+Kitopi,Dubai,Cloud Kitchen,400,0.15,2025-01-25,Series C,UAE,415
+Tabby,Riyadh,BNPL/Fintech,100,,2025-02-15,Series C,Saudi Arabia,275
+Tamara,Riyadh,BNPL,80,0.08,2025-03-05,Series B,Saudi Arabia,216
+Wio Bank,Abu Dhabi,Neobank,50,0.05,2025-01-20,Series A,UAE,400
+Foodics,Riyadh,Restaurant Tech,100,0.12,2025-02-28,Series C,saudi arabia,170
+Lyft,San Francisco,Ride Hailing,1000,0.07,2025-01-26,Post-IPO,United States,
+Udemy,San francisco,Edtech,280,0.1,2025-02-05,Post-IPO,United States,
+Coursera,Mountain View,EdTech,150,0.1,2025-01-18,Post-IPO,United States,
+Chegg,Santa Clara,EdTech,500,0.23,2025-03-05,Post-IPO,United States,
+2U Inc,Lanham MD,EdTech,1000,0.3,2025-01-22,Post-IPO,United States,
+Duolingo,Pittsburgh,EdTech,100,0.1,2025-02-18,Post-IPO,United States,
+Blend Labs,San Francisco,Mortgage Tech,200,0.2,2025-01-15,Post-IPO,United States,
+Better.com,New York,Mortgage / Fintech,3000,0.5,2025-02-10,Post-IPO,United States,
+Lemonade Inc,New York,Insurtech,100,0.08,2025-03-08,Post-IPO,United States,
+Root Insurance,Columbus OH,Insurtech,300,0.17,2025-01-28,Post-IPO,United States,
+Oscar Health,New York,Health Insurance,100,0.08,2025-02-22,Post-IPO,United States,
+Hims & Hers,San Francisco,Health / Telehealth,150,0.06,2025-03-15,Post-IPO,United States,
+Teladoc Health,Purchase NY,Telehealth,900,0.1,2025-01-20,Post-IPO,United States,
+23andMe,South San Francisco,Genomics,200,0.25,2025-02-05,Post-IPO,United States,
+Medline,Northfield IL,Healthcare,400,0.04,2025-03-01,Private,United States,
+Babylon Health,London,Telehealth,1000,0.35,2025-01-25,Post-IPO,United Kingdom,
+Benevolent AI,London,AI / Pharma,200,0.5,2025-02-15,Post-IPO,United Kingdom,
